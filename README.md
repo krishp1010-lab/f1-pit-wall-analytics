@@ -85,15 +85,15 @@ weather rankings and strategy comparisons.
 
 ### Driver Profile
 
-![Driver Profile](documentation/screenshots/driver_profile.png)
+![Driver Profile](documentation/screenshots/Driver_Profile.png)
 
 ### Team Comparison
 
-![Team Comparison](documentation/screenshots/team_comparison.png)
+![Team Comparison](documentation/screenshots/Team_comparison.png)
 
 ### Pit Wall Leaderboards
 
-![Leaderboards](documentation/screenshots/leaderboards.png)
+![Leaderboards](documentation/screenshots/Pit_wall_Leaderboards.png)
 
 ## Project Structure
 
