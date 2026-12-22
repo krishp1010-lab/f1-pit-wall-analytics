@@ -1,0 +1,8 @@
+requests
+numpy
+pandas
+sqlalchemy
+pymysql
+cryptography
+streamlit==1.37.1
+plotly

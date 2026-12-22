@@ -1,0 +1,20 @@
+# Database credentials
+**/.streamlit/secrets.toml
+.env
+
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Local datasets and downloaded API cache
+Data/
+
+# Original assignment document
+F1 Pit Wall Analytics - Final DA Project.pdf
+
+desktop.ini
+.env.*
+
+git check-ignore -v app/.streamlit/secrets.toml
