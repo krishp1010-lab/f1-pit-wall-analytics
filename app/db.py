@@ -1,3 +1,5 @@
+import ssl
+import certifi
 import pandas as pd
 import streamlit as st
 
@@ -19,9 +21,23 @@ def get_engine():
         database=config["database"]
     )
 
+    connect_args = {
+        "connect_timeout": 15
+    }
+
+    if config.get("ssl", False):
+
+        connect_args["ssl"] = (
+            ssl.create_default_context(
+                cafile=certifi.where()
+            )
+        )
+
     return create_engine(
         url,
-        pool_pre_ping=True
+        pool_pre_ping=True,
+        pool_recycle=300,
+        connect_args=connect_args
     )
 
 
