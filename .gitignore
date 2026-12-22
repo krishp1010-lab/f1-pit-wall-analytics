@@ -16,5 +16,3 @@ F1 Pit Wall Analytics - Final DA Project.pdf
 
 desktop.ini
 .env.*
-
-git check-ignore -v app/.streamlit/secrets.toml
