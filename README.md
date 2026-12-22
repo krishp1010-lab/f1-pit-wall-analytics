@@ -73,7 +73,8 @@ Fastest pit stops, fastest pit crews,
 longest tyre stints, driver performance,
 weather rankings and strategy comparisons.
 
-## Screenshots
+## Live Application
+[Launch F1 Pit Wall Explorer](https://f1-pit-wall-analytics.streamlit.app/)
 
 ### Season Dashboard
 
